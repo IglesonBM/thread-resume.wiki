@@ -1,3 +1,10 @@
+thread também denominados de pequenos processos. as diferenças dos threads é que eles compartilham os mesmos recursos e endereçamento de memória.
+threads possuem pc(contador de programa), registradores especifico, estado e pilha.
+multithreading é onde o processo pode responder a várias solicitações concorrentes, caso haja mais de um processador.
+lembrando: THREAD NÃO PODEM SER ESCALONADOS PELO SO E NEM RODAR SEM ENTIDADES INDEPENDENTES DENTRO DE UM PROCESSO.
+CONCEITO DE MULTITHREADING É uma forma de um processo dividir a si mesmo em duas ou mais tarefas que podem ser executadas simultaneamente.
+exemplo1:
+
 #include <stdio.h>
 #include <pthread.h>
 
@@ -24,3 +31,5 @@ int main ()
     pthread_exit(NULL);
     return 0;
 }
+
+exemplo2:
